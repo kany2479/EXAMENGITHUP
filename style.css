@@ -1,0 +1,74 @@
+body{
+    background-color: rgb(93, 190, 222);
+}
+@keyframes bouger {
+    0%{
+        top: 40px;
+    }
+    100%{
+        top: 60px;
+    }
+}
+.nuageA{
+   display: flex;
+    width: 200px;
+    height: 80px;
+    background-color: white;
+    border-radius: 50px;
+    margin: 120px;
+    margin-left: 300px;
+    animation: bouger 4s infinite alternate;
+}
+.nuage1{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    position: relative;
+    margin-top: -20px;
+    margin-left: 20px;
+    background-color: white;
+
+}
+.nuage2{
+     width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    position: relative;
+    margin-top: -20px;
+    margin-left: 0px;
+    background-color: white;
+
+}
+.nuageB{
+   display: flex;
+    width: 200px;
+    height: 70px;
+    background-color: white;
+    border-radius: 50px;
+    margin: 120px;
+    margin-left: 500px;
+    animation: bouger 4s infinite alternate;
+}
+.nuage3{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    position: relative;
+    margin-top: -100px;
+    margin-left: 10px;
+    background-color: white;
+    
+
+
+}
+.nuage4{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    position: relative;
+    margin-top: -100px;
+    margin-left: 70px;
+    background-color: white;
+
+
+}
